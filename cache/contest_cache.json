@@ -1,0 +1,40 @@
+{
+  "biweekly": {
+    "data": {
+      "duration": 5400,
+      "end_time": 1783180800,
+      "problems": [
+        "unique-middle-element",
+        "maximum-valid-pair-sum",
+        "minimum-operations-to-transform-binary-string",
+        "count-distinct-ways-to-form-target-from-two-strings"
+      ],
+      "slug": "biweekly-contest-186",
+      "start_time": 1783175400,
+      "title": "Biweekly Contest 186",
+      "type": "biweekly"
+    },
+    "number": 186,
+    "slug": "biweekly-contest-186",
+    "updated": 1783526112
+  },
+  "weekly": {
+    "data": {
+      "duration": 5400,
+      "end_time": 1783224000,
+      "problems": [
+        "sum-of-integers-with-maximum-digit-range",
+        "subsequence-after-one-replacement",
+        "divisible-game",
+        "palindromic-subarray-sum"
+      ],
+      "slug": "weekly-contest-509",
+      "start_time": 1783218600,
+      "title": "Weekly Contest 509",
+      "type": "weekly"
+    },
+    "number": 509,
+    "slug": "weekly-contest-509",
+    "updated": 1783526110
+  }
+}
